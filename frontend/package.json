@@ -9,7 +9,7 @@
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
   },
   "dependencies": {
-    "@privy-io/react-auth": "^1.90.0",
+    "@privy-io/react-auth": "^3.14.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "viem": "^2.0.0"
@@ -24,7 +24,7 @@
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.4.5",
     "typescript": "^5.2.2",
-    "vite": "^5.0.8"
+    "vite": "^7.3.1"
   }
 }
 
